@@ -62,28 +62,25 @@ Answer (shortened; full JSON has 5 results, this shows the top one), read live f
 
 ## Add it to Claude
 
-(Steps read from [Claude's own connector docs](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp) on Dec 11, 2026.)
+(Steps read from [Claude's own connector docs](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp) on Dec 13, 2026. Custom connectors work on Free, Pro, Max, Ultra, Team and Enterprise plans; the Free plan allows one.)
 
-**Pro or Max plan (individual account):**
-1. Go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors) (Settings > Connectors).
+1. Go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors) (Customize > Connectors).
 2. Click **+ Add**, then **Add custom connector**.
 3. Enter the URL `https://shipradarai.com/api/mcp` and click **Continue**.
-4. Under **Sign-in method**, leave it as **No sign-in** (Claude should detect this automatically).
-5. Click **Add**.
-6. In a chat, click the **+** button, then **Connectors**, and turn ShipRadar on for that conversation.
+4. Check the name Claude filled in. Under **Sign-in method**, keep **No sign-in**.
+5. Add it.
 
-**Team or Enterprise plan:** an Owner or Primary Owner adds it first under Organization settings > Connectors (same URL, "Web" custom connector, no sign-in), then each member turns it on under Customize > Connectors.
+**Team or Enterprise plan:** an Owner or Primary Owner adds it first under Organization settings > Connectors (same URL, no sign-in), then members turn it on.
 
 ## Add it to ChatGPT
 
-(Steps read from [OpenAI's own help center](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) and current ChatGPT settings on Dec 11, 2026. Custom connectors need a Plus, Pro, Business, Enterprise or Edu plan.)
+(Read from [OpenAI's own help center](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt) on Dec 13, 2026.) Custom MCP servers are available to ChatGPT Business and Enterprise/Edu workspaces on the web. A workspace admin or owner (or, on Enterprise/Edu, a member they authorize) adds it:
 
-1. In ChatGPT on the web, go to **Settings > Apps & Connectors > Advanced settings**.
-2. Turn on **Developer mode**.
-3. Back in **Settings > Apps & Connectors**, click **Create** (or **Add connector**).
-4. Enter a name ("ShipRadar") and the URL `https://shipradarai.com/api/mcp`.
-5. Set authentication to **No authentication**.
-6. Save, then turn the connector on in a chat from the **+** menu under **Connectors** (or ask ChatGPT to use it).
+1. Go to [Plugins](https://chatgpt.com/plugins).
+2. Select the plus button, then **Add custom MCP server**.
+3. Enter a name ("ShipRadar") and, under Connection, the URL `https://shipradarai.com/api/mcp`.
+4. Set authentication to none, review the risk warning, tick the checkbox and select **Create as a plugin**.
+5. Install the plugin, start a new chat, type **@** and select ShipRadar.
 
 ## Add it to Cursor
 
